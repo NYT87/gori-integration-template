@@ -1,0 +1,29 @@
+{
+  "name": "gori-integration-acme",
+  "version": "0.1.0",
+  "description": "A Gori integration for Acme. Rename it, then replace the Acme tool with yours.",
+  "keywords": [
+    "gori-integration"
+  ],
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "peerDependencies": {
+    "@gorihq/core": "^1.0.0"
+  },
+  "devDependencies": {
+    "@gorihq/core": "^1.1.0",
+    "@gorihq/integration-kit": "^1.0.1"
+  }
+}
